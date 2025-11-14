@@ -1,0 +1,4 @@
+flask==3.1.0
+SQLAlchemy==1.4.54
+redis==4.5.5
+requests==2.32.5
